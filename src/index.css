@@ -1,0 +1,89 @@
+body {
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Calculator shell */
+.calculator {
+  width: 300px;
+  background: #2b2b2b;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Display */
+.screen {
+  color: white;
+  text-align: right;
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  padding: 20px 10px;
+  overflow: hidden;
+  animation: slide 0.25s ease-in-out;
+}
+
+/* Slide animation (iOS-style) */
+@keyframes slide {
+  from {
+    transform: translateY(10px);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.4rem;
+  background: #3a3a3a;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.05s ease;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operators */
+.operator {
+  background: #ff9f0a;
+  color: white;
+}
+
+/* Utility buttons */
+.utility {
+  background: #a5a5a5;
+  color: black;
+}
+
+/* Zero button */
+.zero {
+  grid-column: span 2;
+  border-radius: 30px;
+  text-align: left;
+  padding-left: 25px;
+}
+.heading-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+}
+
+.heading {
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
